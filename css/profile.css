@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    padding: 20px;
+}
+
+.account-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+}
+
+.account-card h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.info-group p {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    transition: 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #1669c1;
+}
+
+.btn-logout {
+    background-color: #e53935;
+}
+
+.btn-logout:hover {
+    background-color: #d32f2f;
+}

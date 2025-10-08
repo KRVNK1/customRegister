@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/register.css">
+    <title>Регистрация</title>
+</head>
+<body>
+    <div class="container">
+        <form class="form">
+            <h1>Регистрация</h1>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required>
+            </div>
+            <div class="form-group">
+                <label for="email">ФИО</label>
+                <input type="text" name="name" id="name" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input type="password" autocomplete="" name="password" id="password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm-password">Повторите пароль</label>
+                <input type="password" autocomplete="" name="confirmPassword" id="confirm-password" required>
+            </div>
+
+            <p id="register-message"></p>
+
+            <button type="submit">Зарегистрироваться</button>
+            <a href="../login.html">Есть аккаунт? Войти</a>
+        </form>
+    </div>
+
+    <script src="../js/register.js"></script>
+</body>
+</html>
